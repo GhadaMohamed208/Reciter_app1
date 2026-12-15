@@ -1,6 +1,24 @@
 # Quran Reciter AI (`Reciter_app1`)
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://reciterapp1-csgsvwr9drfni7zilz2y9u.streamlit.app/)
+
+**Live App:** [https://reciterapp1-csgsvwr9drfni7zilz2y9u.streamlit.app/](https://reciterapp1-csgsvwr9drfni7zilz2y9u.streamlit.app/)
+
 A deep learning system and bilingual (Arabic / English) **Streamlit** web application for identifying **40 Quranic reciters and recitation styles** from audio recordings using 64-band log-Mel spectrograms and a compact 2D CNN.
+
+---
+
+## App Preview
+
+![Home — Upload Recitation](assets/app_home.jpg)
+
+| Identification Result | Audio Waveform & Mel Spectrogram |
+| :---: | :---: |
+| ![Identification Result](assets/app_result.jpg) | ![Waveform and Mel Spectrogram](assets/app_audio_analysis.jpg) |
+
+| About & How It Works | Supported Reciters (40 Classes) |
+| :---: | :---: |
+| ![About Page](assets/app_about.jpg) | ![Supported Reciters](assets/app_reciters.jpg) |
 
 ---
 
@@ -131,6 +149,7 @@ Summary from [`reciter_project_40/table_summary.csv`](reciter_project_40/table_s
 Reciter_app1/
 ├── app.py                              # Bilingual Streamlit web application
 ├── requirements.txt                    # Python dependencies
+├── assets/                             # App screenshots displayed in README
 ├── EveryAyah_40_classes.ipynb          # Main training, cross-surah, noise & open-set notebook
 ├── external_eval_and_finetune.ipynb    # External audio evaluation, fine-tuning & calibration
 ├── models/
