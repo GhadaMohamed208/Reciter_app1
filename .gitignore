@@ -1,0 +1,23 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large datasets, extracted Mel features, and caches (too large for GitHub)
+reciter_project_40/dataset_balanced_40.npz
+reciter_project_40/features/
+reciter_project_40/experiment1_cache/
+reciter_project_40-*/
+
+# Duplicate / legacy checkpoints (canonical cross-surah checkpoint is in models/)
+reciter_project_40/cnn40_crosssurah_best.pt
+reciter_project_40/cross_surah_best.pt
+reciter_project_40/experiment1_results/cross_surah_best.pt

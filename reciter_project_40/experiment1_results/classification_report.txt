@@ -1,0 +1,46 @@
+                     precision    recall  f1-score   support
+
+AbdulBaset_Mujawwad     0.9770    0.9933    0.9851       300
+AbdulBaset_Murattal     0.9967    0.9967    0.9967       300
+         AbdulSamad     0.9836    1.0000    0.9917       300
+Abdullah_AlJuhaynee     0.9858    0.9233    0.9535       300
+    Abdullah_Basfar     1.0000    1.0000    1.0000       300
+   Abdullah_Matroud     1.0000    1.0000    1.0000       300
+      Ahmed_AlAjamy     0.9248    0.9433    0.9340       300
+        Ahmed_Neana     0.9967    0.9933    0.9950       300
+    Akram_AlAlaqimy     1.0000    0.9867    0.9933       300
+            Alafasy     0.9403    0.9967    0.9676       300
+ Ali_Hajjaj_AlSuesy     0.8787    0.9900    0.9310       300
+          Ali_Jaber     0.8621    1.0000    0.9259       300
+       Ayman_Sowaid     0.9868    0.9933    0.9900       300
+         Aziz_Alili     1.0000    0.9967    0.9983       300
+        Fares_Abbad     1.0000    0.9933    0.9967       300
+            Ghamadi     0.9432    0.9967    0.9692       300
+           Hudhaify     1.0000    0.9967    0.9983       300
+             Husary     0.9905    0.6933    0.8157       300
+     Husary_Muallim     0.8949    0.9933    0.9415       300
+     Karim_Mansoori     1.0000    0.9733    0.9865       300
+ Khaalid_AlQahtaani     0.9456    0.9267    0.9360       300
+  Khalefa_AlTunaiji     0.9836    1.0000    0.9917       300
+    Maher_AlMuaiqly     0.9783    0.6000    0.7438       300
+Mahmoud_Ali_AlBanna     1.0000    1.0000    1.0000       300
+  Minshawi_Murattal     0.9772    1.0000    0.9885       300
+    Muhammad_Ayyoub     0.9832    0.9767    0.9799       300
+   Muhammad_Jibreel     1.0000    0.9733    0.9865       300
+     Muhsin_AlQasim     0.9934    1.0000    0.9967       300
+    Nasser_AlQatami     0.9868    1.0000    0.9934       300
+          Parhizgar     0.9934    1.0000    0.9967       300
+              Rifai     1.0000    1.0000    1.0000       300
+        Sahl_Yassin     0.8688    0.9933    0.9269       300
+     Salah_AlBudair     1.0000    1.0000    1.0000       300
+     Salah_Bukhatir     0.9833    0.9833    0.9833       300
+             Shatri     0.9033    0.9967    0.9477       300
+            Shuraym     0.9934    0.9967    0.9950       300
+             Sudais     0.9927    0.9067    0.9477       300
+            Tablawi     1.0000    1.0000    1.0000       300
+      Yaser_Salamah     0.9464    1.0000    0.9724       300
+    Yasser_AlDosari     1.0000    1.0000    1.0000       300
+
+           accuracy                         0.9703     12000
+          macro avg     0.9723    0.9703    0.9689     12000
+       weighted avg     0.9723    0.9703    0.9689     12000

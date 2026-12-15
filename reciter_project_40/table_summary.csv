@@ -1,0 +1,22 @@
+Experiment,Metric,Value
+Ayah split (upper bound),test accuracy,0.9976
+Cross-surah,test accuracy,0.9786
+Cross-surah,macro F1,0.9782
+Mean-spectrum baseline,"accuracy, ayah split",0.9753
+Mean-spectrum baseline,"accuracy, cross-surah",0.9418
+"Short audio, 1 s",accuracy (cross-surah model),0.9098
+"Short audio, 2 s",accuracy (cross-surah model),0.9616
+"Short audio, 3 s",accuracy (cross-surah model),0.9746
+"Short audio, 4 s",accuracy (cross-surah model),0.9786
+"Noise, clean",accuracy (cross-surah model),0.9786
+"Noise, 20dB",accuracy (cross-surah model),0.2342
+"Noise, 10dB",accuracy (cross-surah model),0.1202
+"Noise, 5dB",accuracy (cross-surah model),0.086
+"Noise, 0dB",accuracy (cross-surah model),0.0381
+Open-set,closed-set accuracy on known test,0.9691
+Open-set,AUROC (max-softmax score),0.9355
+Open-set,known test accepted,0.9531
+Open-set,unknown test rejected,0.64
+"External MP3Quran (main, duplicates removed)",segment accuracy,0.5767
+"External MP3Quran (main, duplicates removed)",file accuracy,0.6667
+"External MP3Quran (all classes, optimistic)",segment accuracy,0.7983

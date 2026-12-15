@@ -1,0 +1,388 @@
+{
+  "ayah_split_test_acc": 0.9976,
+  "surah_seed": 0,
+  "train_surahs": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11
+  ],
+  "val_surahs": [
+    2,
+    3
+  ],
+  "test_surahs": [
+    9,
+    10
+  ],
+  "cross_surah_test_acc": 0.9786,
+  "cross_surah_macro_f1": 0.9782332611554473,
+  "cross_surah_best_val_acc": 0.9843,
+  "cross_surah_per_class_acc": {
+    "Minshawi_Murattal": 0.984,
+    "Alafasy": 0.984,
+    "AbdulBaset_Murattal": 1.0,
+    "Husary": 1.0,
+    "Mahmoud_Ali_AlBanna": 1.0,
+    "Tablawi": 1.0,
+    "Sudais": 0.984,
+    "Shuraym": 0.84,
+    "Maher_AlMuaiqly": 0.984,
+    "Ghamadi": 0.96,
+    "Yasser_AlDosari": 1.0,
+    "Hudhaify": 1.0,
+    "Shatri": 0.84,
+    "AbdulSamad": 0.988,
+    "Ahmed_AlAjamy": 0.996,
+    "Rifai": 1.0,
+    "Muhammad_Ayyoub": 0.992,
+    "Salah_AlBudair": 0.996,
+    "Abdullah_Basfar": 0.996,
+    "Husary_Muallim": 1.0,
+    "Muhammad_Jibreel": 0.988,
+    "Parhizgar": 0.98,
+    "Salah_Bukhatir": 1.0,
+    "Muhsin_AlQasim": 0.708,
+    "Abdullah_AlJuhaynee": 1.0,
+    "Abdullah_Matroud": 1.0,
+    "Ahmed_Neana": 1.0,
+    "AbdulBaset_Mujawwad": 0.972,
+    "Khalefa_AlTunaiji": 1.0,
+    "Karim_Mansoori": 0.992,
+    "Khaalid_AlQahtaani": 0.988,
+    "Nasser_AlQatami": 1.0,
+    "Ali_Hajjaj_AlSuesy": 0.984,
+    "Sahl_Yassin": 0.988,
+    "Aziz_Alili": 1.0,
+    "Yaser_Salamah": 1.0,
+    "Akram_AlAlaqimy": 1.0,
+    "Ali_Jaber": 1.0,
+    "Fares_Abbad": 1.0,
+    "Ayman_Sowaid": 1.0
+  },
+  "mean_spectrum_baseline_cross_surah": 0.9418,
+  "mean_spectrum_baseline_ayah_split": 0.9753,
+  "short_audio_acc_by_seconds": {
+    "1": 0.9098,
+    "2": 0.9616,
+    "3": 0.9746,
+    "4": 0.9786
+  },
+  "noise_acc": {
+    "clean": 0.9786,
+    "20dB": 0.2342,
+    "10dB": 0.1202,
+    "5dB": 0.086,
+    "0dB": 0.0381
+  },
+  "noise_note": "noise added in mel-power domain at the given SNR (approximation), model not retrained with noise",
+  "open_set": {
+    "unknown_reciters": [
+      "Ayman_Sowaid",
+      "Hudhaify",
+      "Khaalid_AlQahtaani",
+      "Maher_AlMuaiqly",
+      "Muhammad_Jibreel",
+      "Rifai",
+      "Tablawi",
+      "Yaser_Salamah"
+    ],
+    "n_known_classes": 32,
+    "closed_set_acc_known": 0.969125,
+    "auroc_max_softmax": 0.9355166249999999,
+    "threshold_from_known_val": 0.9699761271476746,
+    "known_test_accepted": 0.953125,
+    "unknown_test_rejected": 0.64,
+    "best_val_acc": 0.98475
+  },
+  "external": {
+    "source": "MP3Quran.net API v3, streamed in memory, first ~3 MB of each surah file",
+    "surahs_allowed": [
+      2,
+      3,
+      9,
+      10
+    ],
+    "surahs_per_reciter": 4,
+    "classes_not_covered": [
+      "AbdulSamad",
+      "Husary_Muallim",
+      "Parhizgar",
+      "Karim_Mansoori",
+      "Aziz_Alili",
+      "Ayman_Sowaid"
+    ],
+    "api_mismatch_skipped": [],
+    "duplicate_check_scores": {
+      "Minshawi_Murattal": 0.9371712803840637,
+      "Alafasy": 0.5954661965370178,
+      "AbdulBaset_Murattal": 0.8867948055267334,
+      "AbdulBaset_Mujawwad": 0.9506503939628601,
+      "Husary": 0.9947232604026794,
+      "Mahmoud_Ali_AlBanna": 0.8688777089118958,
+      "Tablawi": 0.9328970313072205,
+      "Sudais": 0.5117782950401306,
+      "Shuraym": 0.8536845445632935,
+      "Maher_AlMuaiqly": 0.4276098906993866,
+      "Ghamadi": 0.9422811269760132,
+      "Yasser_AlDosari": 0.902420163154602,
+      "Hudhaify": 0.9437274932861328,
+      "Shatri": 0.954273521900177,
+      "Ahmed_AlAjamy": 0.9303445219993591,
+      "Rifai": 0.9062557816505432,
+      "Muhammad_Ayyoub": 0.9450172185897827,
+      "Salah_AlBudair": 0.4111672043800354,
+      "Abdullah_Basfar": 0.45890823006629944,
+      "Muhammad_Jibreel": 0.9669183492660522,
+      "Salah_Bukhatir": 0.8264056444168091,
+      "Muhsin_AlQasim": 0.8509431481361389,
+      "Abdullah_AlJuhaynee": 0.6010947227478027,
+      "Abdullah_Matroud": 0.6889481544494629,
+      "Ahmed_Neana": 0.9279321432113647,
+      "Khalefa_AlTunaiji": 0.8579851984977722,
+      "Khaalid_AlQahtaani": 0.8685476183891296,
+      "Nasser_AlQatami": 0.8121166825294495,
+      "Ali_Hajjaj_AlSuesy": 0.9617258906364441,
+      "Sahl_Yassin": 0.9384474754333496,
+      "Yaser_Salamah": 0.6347859501838684,
+      "Akram_AlAlaqimy": 0.9727287292480469,
+      "Ali_Jaber": 0.45897436141967773,
+      "Fares_Abbad": 0.8769580721855164
+    },
+    "duplicate_threshold": 0.75,
+    "flagged_classes": [
+      "AbdulBaset_Mujawwad",
+      "AbdulBaset_Murattal",
+      "Ahmed_AlAjamy",
+      "Ahmed_Neana",
+      "Akram_AlAlaqimy",
+      "Ali_Hajjaj_AlSuesy",
+      "Fares_Abbad",
+      "Ghamadi",
+      "Hudhaify",
+      "Husary",
+      "Khaalid_AlQahtaani",
+      "Khalefa_AlTunaiji",
+      "Mahmoud_Ali_AlBanna",
+      "Minshawi_Murattal",
+      "Muhammad_Ayyoub",
+      "Muhammad_Jibreel",
+      "Muhsin_AlQasim",
+      "Nasser_AlQatami",
+      "Rifai",
+      "Sahl_Yassin",
+      "Salah_Bukhatir",
+      "Shatri",
+      "Shuraym",
+      "Tablawi",
+      "Yasser_AlDosari"
+    ],
+    "all_classes": {
+      "classes": [
+        "AbdulBaset_Mujawwad",
+        "AbdulBaset_Murattal",
+        "Abdullah_AlJuhaynee",
+        "Abdullah_Basfar",
+        "Abdullah_Matroud",
+        "Ahmed_AlAjamy",
+        "Ahmed_Neana",
+        "Akram_AlAlaqimy",
+        "Alafasy",
+        "Ali_Hajjaj_AlSuesy",
+        "Ali_Jaber",
+        "Fares_Abbad",
+        "Ghamadi",
+        "Hudhaify",
+        "Husary",
+        "Khaalid_AlQahtaani",
+        "Khalefa_AlTunaiji",
+        "Maher_AlMuaiqly",
+        "Mahmoud_Ali_AlBanna",
+        "Minshawi_Murattal",
+        "Muhammad_Ayyoub",
+        "Muhammad_Jibreel",
+        "Muhsin_AlQasim",
+        "Nasser_AlQatami",
+        "Rifai",
+        "Sahl_Yassin",
+        "Salah_AlBudair",
+        "Salah_Bukhatir",
+        "Shatri",
+        "Shuraym",
+        "Sudais",
+        "Tablawi",
+        "Yaser_Salamah",
+        "Yasser_AlDosari"
+      ],
+      "n_files": 136,
+      "n_segments": 4030,
+      "segment_acc": 0.7982630272952853,
+      "file_acc": 0.8602941176470589,
+      "internal_cross_surah_acc_same_classes": 0.976,
+      "per_class_segment_acc": {
+        "Minshawi_Murattal": 1.0,
+        "Alafasy": 0.5416666666666666,
+        "AbdulBaset_Murattal": 0.9416666666666667,
+        "Husary": 0.9333333333333333,
+        "Mahmoud_Ali_AlBanna": 0.55,
+        "Tablawi": 1.0,
+        "Sudais": 0.475,
+        "Shuraym": 1.0,
+        "Maher_AlMuaiqly": 0.6833333333333333,
+        "Ghamadi": 0.95,
+        "Yasser_AlDosari": 0.9666666666666667,
+        "Hudhaify": 0.725,
+        "Shatri": 1.0,
+        "Ahmed_AlAjamy": 0.975,
+        "Rifai": 0.9916666666666667,
+        "Muhammad_Ayyoub": 0.49166666666666664,
+        "Salah_AlBudair": 0.8375,
+        "Abdullah_Basfar": 0.55,
+        "Muhammad_Jibreel": 0.9333333333333333,
+        "Salah_Bukhatir": 0.9666666666666667,
+        "Muhsin_AlQasim": 0.48333333333333334,
+        "Abdullah_AlJuhaynee": 0.75,
+        "Abdullah_Matroud": 0.0,
+        "Ahmed_Neana": 1.0,
+        "AbdulBaset_Mujawwad": 0.9416666666666667,
+        "Khalefa_AlTunaiji": 0.31666666666666665,
+        "Khaalid_AlQahtaani": 0.9916666666666667,
+        "Nasser_AlQatami": 0.9666666666666667,
+        "Ali_Hajjaj_AlSuesy": 0.9833333333333333,
+        "Sahl_Yassin": 0.9833333333333333,
+        "Yaser_Salamah": 0.8833333333333333,
+        "Akram_AlAlaqimy": 0.9583333333333334,
+        "Ali_Jaber": 0.5545454545454546,
+        "Fares_Abbad": 0.8083333333333333
+      }
+    },
+    "without_flagged": {
+      "classes": [
+        "Abdullah_AlJuhaynee",
+        "Abdullah_Basfar",
+        "Abdullah_Matroud",
+        "Alafasy",
+        "Ali_Jaber",
+        "Maher_AlMuaiqly",
+        "Salah_AlBudair",
+        "Sudais",
+        "Yaser_Salamah"
+      ],
+      "n_files": 36,
+      "n_segments": 1030,
+      "segment_acc": 0.5766990291262136,
+      "file_acc": 0.6666666666666666,
+      "internal_cross_surah_acc_same_classes": 0.9937777777777776,
+      "per_class_segment_acc": {
+        "Alafasy": 0.5416666666666666,
+        "Sudais": 0.475,
+        "Maher_AlMuaiqly": 0.6833333333333333,
+        "Salah_AlBudair": 0.8375,
+        "Abdullah_Basfar": 0.55,
+        "Abdullah_AlJuhaynee": 0.75,
+        "Abdullah_Matroud": 0.0,
+        "Yaser_Salamah": 0.8833333333333333,
+        "Ali_Jaber": 0.5545454545454546
+      }
+    },
+    "note": "same reciters, different publisher, studio recordings; class mapping by name matching; duplicate check is a heuristic"
+  },
+  "noise_waveform": {
+    "classes": [
+      "Alafasy",
+      "Sudais",
+      "Shuraym",
+      "Maher_AlMuaiqly",
+      "Ghamadi",
+      "Hudhaify",
+      "Shatri",
+      "Rifai",
+      "Salah_AlBudair",
+      "Minshawi_Murattal"
+    ],
+    "surahs": [
+      9,
+      10
+    ],
+    "n_segments": 693,
+    "acc": {
+      "white_clean": 0.9595959595959596,
+      "white_20dB": 0.2077922077922078,
+      "white_10dB": 0.14862914862914864,
+      "white_5dB": 0.09379509379509379,
+      "white_0dB": 0.01443001443001443,
+      "pink_clean": 0.9595959595959596,
+      "pink_20dB": 0.35209235209235207,
+      "pink_10dB": 0.13997113997113997,
+      "pink_5dB": 0.049062049062049064,
+      "pink_0dB": 0.0
+    }
+  },
+  "noise_training": {
+    "clean": {
+      "clean_model": 0.9595959595959596,
+      "noise_trained_model": 0.5064935064935064
+    },
+    "20dB": {
+      "clean_model": 0.2077922077922078,
+      "noise_trained_model": 0.950937950937951
+    },
+    "10dB": {
+      "clean_model": 0.14862914862914864,
+      "noise_trained_model": 0.8701298701298701
+    },
+    "5dB": {
+      "clean_model": 0.09379509379509379,
+      "noise_trained_model": 0.810966810966811
+    },
+    "0dB": {
+      "clean_model": 0.01443001443001443,
+      "noise_trained_model": 0.6204906204906205
+    }
+  },
+  "noise_training_mixed": {
+    "white_clean": {
+      "clean_model": 0.9595959595959596,
+      "mixed_trained_model": 0.9206349206349206
+    },
+    "white_20dB": {
+      "clean_model": 0.2077922077922078,
+      "mixed_trained_model": 0.9033189033189033
+    },
+    "white_10dB": {
+      "clean_model": 0.14862914862914864,
+      "mixed_trained_model": 0.6176046176046176
+    },
+    "white_5dB": {
+      "clean_model": 0.09379509379509379,
+      "mixed_trained_model": 0.5252525252525253
+    },
+    "white_0dB": {
+      "clean_model": 0.01443001443001443,
+      "mixed_trained_model": 0.32611832611832614
+    },
+    "pink_clean": {
+      "clean_model": 0.9595959595959596,
+      "mixed_trained_model": 0.9206349206349206
+    },
+    "pink_20dB": {
+      "clean_model": 0.35209235209235207,
+      "mixed_trained_model": 0.7518037518037518
+    },
+    "pink_10dB": {
+      "clean_model": 0.13997113997113997,
+      "mixed_trained_model": 0.7878787878787878
+    },
+    "pink_5dB": {
+      "clean_model": 0.049062049062049064,
+      "mixed_trained_model": 0.7243867243867244
+    },
+    "pink_0dB": {
+      "clean_model": 0.0,
+      "mixed_trained_model": 0.6551226551226551
+    }
+  }
+}

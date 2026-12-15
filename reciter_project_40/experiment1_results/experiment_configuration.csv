@@ -1,0 +1,2 @@
+Experiment,Number_of_Reciters,Total_Original_Feature_Samples,Excluded_Surahs,Training_Surahs,Validation_Surahs,Testing_Surahs,Training_Samples,Validation_Samples,Testing_Samples,Feature_Shape,Epochs,Batch_Size,Best_Epoch,Best_Validation_Accuracy,Test_Accuracy,Balanced_Accuracy,Macro_F1,Seed
+Cross-Surah Generalization,40,220723,[1],"[4, 5, 7, 8, 9, 10]","[6, 11]","[2, 3]",12000,12000,12000,"(64, 251)",20,8,16,0.9908333333333333,0.9703333333333334,0.9703333333333333,0.9689129677314,42
