@@ -73,17 +73,6 @@ Summary from [`reciter_project_40/table_summary.csv`](reciter_project_40/table_s
 | **External MP3Quran** (main, duplicates removed) | Segment Acc / File Acc | 57.67% / 66.67% |
 | **External MP3Quran** (all 34 covered classes) | Segment Acc / File Acc | 79.83% / 86.03% |
 
-### Visual Results
-
-<p align="center">
-  <img src="reciter_project_40/fig_confusion_cross_surah.png" alt="Cross-Surah Confusion Matrix" width="48%" />
-  <img src="reciter_project_40/experiment1_results/training_curves.png" alt="Training Curves" width="48%" />
-</p>
-<p align="center">
-  <img src="reciter_project_40/fig_short_audio.png" alt="Short Audio Evaluation" width="48%" />
-  <img src="reciter_project_40/fig_open_set_roc.png" alt="Open-Set ROC Curve" width="48%" />
-</p>
-
 ---
 
 ## Supported Reciters (40 Classes)
